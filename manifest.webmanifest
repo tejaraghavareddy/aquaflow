@@ -1,0 +1,27 @@
+{
+  "name": "AquaFlow — Water Intake Reminder",
+  "short_name": "AquaFlow",
+  "description": "A calm, private water intake tracker with smart reminders, streaks and a seven-day history.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eef7fb",
+  "theme_color": "#0ea5e9",
+  "categories": ["health", "lifestyle", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
